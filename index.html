@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P!NKDOLCE — Editorial Fesyen, Lookbook &amp; Gaya Indonesia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+
+    <!-- Issue Strip -->
+    <div class="issue-strip">
+      <span class="text-label-sm eyebrow">Edisi 14 · Musim Kemarau 2026 · Jakarta — Bandung — Bali</span>
+    </div>
+
+    <!-- Sticky Fashion Masthead -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#sampul" class="logo font-display text-headline-md">
+          P<span class="logo-mark">!</span>NKDOLCE
+        </a>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="index.html" class="nav-link nav-link--active text-label-lg">Editorial</a>
+          <a href="lookbook.html" class="nav-link text-label-lg">Lookbook</a>
+          <a href="desainer.html" class="nav-link text-label-lg">Desainer</a>
+          <a href="gaya.html" class="nav-link text-label-lg">Gaya</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn--secondary">Langganan</button>
+          <button type="button" class="btn btn--icon" aria-label="Buka menu navigasi">
+            <span class="icon">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-main">
+
+      <!-- ===== Section 1: Cover Story ===== -->
+      <section id="sampul" class="section">
+        <div class="container">
+          <div class="hero-grid hero-grid--cover">
+
+            <div class="hero-grid__media">
+              <figure class="media-frame media-frame--cover">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrAHFxY_VXpffqx59OQXfr-GodgbhsmQya2tPgI13L7_gxugacd8DGZKCukPeKZHqfuvMEQ6TyR6TwAhb7aQm2c594jwjmhOC4dZYPZf2BYLiTtnk4eMAOfC8-jwPPC3kRZJUFLbKuCJXNagunmJ8Q_6QY3kb_10wlGYyIAm8d2vBszeAsmJlnFB-dZiD7_HKfI0Y2G4Zv-vs7SWzQgJgE2qDngJEKHdU3dmmU7n9pNIgUjhdvroM-7HNKu-5Acmxcvojg"
+                  alt="Potret editorial seorang model Indonesia mengenakan siluet kebaya modern berbahan organza blush di studio Jakarta">
+              </figure>
+            </div>
+
+            <div class="hero-grid__content">
+              <span class="text-label-sm eyebrow">Kisah Sampul · Fesyen Kontemporer</span>
+
+              <h1 class="text-display-lg text-balance">
+                Romantisisme Tropis &amp; Siluet Baru Jakarta
+              </h1>
+
+              <p class="text-body-lg text-muted text-pretty max-prose">
+                Dari organza sutra berwarna blush hingga potongan kebaya modern berstruktur tegas,
+                generasi baru perancang Indonesia merumuskan ulang keanggunan tropis untuk panggung kota.
+              </p>
+
+              <div class="button-row">
+                <a href="cover-story.html" class="btn btn--primary">Baca Kisah Sampul</a>
+                <a href="lookbook.html" class="link-underline text-label-lg">Jelajahi Lookbook</a>
+              </div>
+
+              <dl class="credits-grid">
+                <div>
+                  <dt class="text-label-sm eyebrow">Fotografer</dt>
+                  <dd class="text-body-sm">Nadia Kusuma</dd>
+                </div>
+                <div>
+                  <dt class="text-label-sm eyebrow">Penata Gaya</dt>
+                  <dd class="text-body-sm">Raka Pradipta</dd>
+                </div>
+                <div>
+                  <dt class="text-label-sm eyebrow">Rumah Mode</dt>
+                  <dd class="text-body-sm">Atelier Kemang</dd>
+                </div>
+                <div>
+                  <dt class="text-label-sm eyebrow">Lokasi</dt>
+                  <dd class="text-body-sm">Senopati, Jakarta</dd>
+                </div>
+              </dl>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Section 2: Lookbook 4-Column Grid ===== -->
+      <section id="lookbook" class="section section--blush">
+        <div class="container">
+
+          <div class="section__header-row">
+            <div class="section__heading">
+              <span class="text-label-sm eyebrow">Kurasi Musim Kemarau</span>
+              <h2 class="text-headline-lg section-title">Lookbook Pilihan Redaksi</h2>
+            </div>
+
+            <div class="filter-group" role="group" aria-label="Filter koleksi lookbook">
+              <button type="button" class="chip chip--active" data-filter="all" aria-pressed="true">
+                <span class="text-label-md">Semua</span>
+              </button>
+              <button type="button" class="chip" data-filter="kebaya" aria-pressed="false">
+                <span class="text-label-md">Kebaya Modern</span>
+              </button>
+              <button type="button" class="chip" data-filter="organza" aria-pressed="false">
+                <span class="text-label-md">Organza &amp; Tenun</span>
+              </button>
+              <button type="button" class="chip" data-filter="jalanan" aria-pressed="false">
+                <span class="text-label-md">Gaya Jalanan</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lookbook-grid">
+
+            <!-- Look 01 -->
+            <article class="lookbook-card" data-category="kebaya">
+              <div class="media-frame media-frame--portrait">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrANxMV_RgKXhyapET8qOAmSAtF2qPskpivT7hr30I4PppR07m-Bn4en4b56C0-TjuNSySru8LN-_OgA1GkAW0155mwgRq8drckKruh-Za9Syui14XyHA9iumVLKYBaMrLXZp8HUulEc-AoH9adILLVPOgb2eq9KyzsAPQGyroyWT65rx51OWpkpTr0i3xuYhaVmsTc-_VLL71qfLdeew1VbnthkfczETsPQq6w0mE25Pl1_JT-1rteCYXTFgA"
+                  alt="Look 01: Kebaya modern berbahan sutra blush dengan celana lebar gading">
+              </div>
+              <header class="lookbook-card__header">
+                <span class="text-label-sm eyebrow">Look 01 · Kebaya Modern</span>
+                <h3 class="text-headline-sm">Sutra Blush &amp; Siluet Gading</h3>
+                <p class="text-body-sm text-muted">Karya Sinta Wardhani untuk pekan mode Menteng.</p>
+              </header>
+            </article>
+
+            <!-- Look 02 -->
+            <article class="lookbook-card" data-category="organza">
+              <div class="media-frame media-frame--portrait">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrC2rIJbMsRVog6Gw5rQWxPl6oBdZfTF3Is_KiSvzyv1uG96uTGSTb3MG4xP_wqnJKepsmNS1gWrJ0F97R9BiMHS_LTYUf1nxujel-m79ajY90LiasEdr63OggBQt794Htz58zJd6DFMxwSyU_3wk1jlJ1UbK2OXmqh8Dl0xgiQk4ZrbJQi-To9mL1LjIgjyoZbUCQf7flzjFC6ibCLFB0sPtCWB1tSmM1Idx_HbUfOYJ3qwkFtVUB7AVy1pB9w"
+                  alt="Look 02: Gaun midi organza lipit berwarna magenta-rose">
+              </div>
+              <header class="lookbook-card__header">
+                <span class="text-label-sm eyebrow">Look 02 · Organza &amp; Tenun</span>
+                <h3 class="text-headline-sm">Lipit Organza Mawar</h3>
+                <p class="text-body-sm text-muted">Detail lipit tangan dari studio independen Bandung.</p>
+              </header>
+            </article>
+
+            <!-- Look 03 -->
+            <article class="lookbook-card" data-category="organza">
+              <div class="media-frame media-frame--portrait">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrBUbBB-rgPIjBRX7yy2ZsfPSDR3zsfC87NKpLJkA03JshfS4zYqdVivJRDBOXTT529ucMgd5yEoynuThunbDbJaURrnRQKFlYjuMYuWSBCA_6AqS8AsGuWvfNWsFkEG8MVyW5f_u8JOk9_FOCUPvp_FtSMG6TZtUIPo5CSagH2sbgKXT1euFNZPh667t3RnLST682KKYqoPU_bYoFBaf5vm9oJ8BOZhwNRBtH7_G-ifvPu_KV-xYuEsXHk0Mg"
+                  alt="Look 03: Jaket pendek berbahan tenun ikat pastel rose dan ekru">
+              </div>
+              <header class="lookbook-card__header">
+                <span class="text-label-sm eyebrow">Look 03 · Organza &amp; Tenun</span>
+                <h3 class="text-headline-sm">Tenun Ikat Pastel</h3>
+                <p class="text-body-sm text-muted">Pewarnaan alami akar mengkudu dan kapur sirih.</p>
+              </header>
+            </article>
+
+            <!-- Look 04 -->
+            <article class="lookbook-card" data-category="jalanan">
+              <div class="media-frame media-frame--portrait">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrA9pmZ5u0h1ZvmIFcW6dX4kR30CvDoTMXilA5SoaE-Hx3TFQ0pwXX42gNj5g741z3p7S0I6DlxnNbuQCvffPAuhyYd11Ne261tud6x8dHb-CnKPmHS5Krc-tvXTM96MRAXzF9io7cu4iBZvEmHr69zqdtuhAWbE_IMzZHZBaORifD8AEdc7E2laTnYFf1vyqKehWLgDiIUdVDp3Ok8uRKW996PB5u_HdwBJQ1wKmZrfUay0FwXHnfvCHFJHubQmhQ"
+                  alt="Look 04: Blazer linen gading kebesaran dan syal sutra fuksia di Senopati">
+              </div>
+              <header class="lookbook-card__header">
+                <span class="text-label-sm eyebrow">Look 04 · Gaya Jalanan</span>
+                <h3 class="text-headline-sm">Sore di Senopati</h3>
+                <p class="text-body-sm text-muted">Paduan blazer linen ringan dan aksen syal fuksia.</p>
+              </header>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Section 3: Desainer & Catatan Gaya ===== -->
+      <section id="fitur" class="section">
+        <div class="container">
+          <div class="feature-grid">
+
+            <div class="feature-intro">
+              <span class="text-label-sm eyebrow">Desainer &amp; Wacana</span>
+              <h2 class="text-headline-md">Suara dari Balik Atelier Nusantara</h2>
+              <p class="text-body-sm text-muted max-prose">
+                Percakapan bersama para perajin tekstil, penata gaya, dan direktur kreatif
+                yang membentuk wajah fesyen Indonesia hari ini.
+              </p>
+            </div>
+
+            <div class="feature-cards">
+
+              <a href="#arsip" class="card-interactive">
+                <div class="card-interactive__body">
+                  <span class="text-label-sm eyebrow">Wawancara · 6 Menit Baca</span>
+                  <h3 class="text-headline-sm">Menghidupkan Kembali Tenun Sutra Garut</h3>
+                  <p class="text-body-sm text-muted">
+                    Bagaimana kolaborasi studio muda menjaga alat tenun bukan mesin tetap
+                    relevan di lemari pakaian urban.
+                  </p>
+                </div>
+                <span class="card-interactive__cta">
+                  Baca Artikel <span class="icon" aria-hidden="true">arrow_forward</span>
+                </span>
+              </a>
+
+              <a href="#arsip" class="card-interactive">
+                <div class="card-interactive__body">
+                  <span class="text-label-sm eyebrow">Direktori · Bandung &amp; Bali</span>
+                  <h3 class="text-headline-sm">Peta Ruang Kurasi Independen</h3>
+                  <p class="text-body-sm text-muted">
+                    Daftar butik konsep, galeri tekstil, dan rumah mode berskala kecil yang
+                    patut dikunjungi akhir pekan ini.
+                  </p>
+                </div>
+                <span class="card-interactive__cta">
+                  Lihat Peta <span class="icon" aria-hidden="true">arrow_forward</span>
+                </span>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Section 4: Struktur Tim Redaksi ===== -->
+      <section id="tim" class="section section--blush">
+        <div class="container section__stack">
+
+          <div class="section__header-row">
+            <div class="section__heading">
+              <span class="text-label-sm eyebrow">Redaksi &amp; Kurasi</span>
+              <h2 class="text-headline-lg section-title">Struktur Tim P!NKDOLCE</h2>
+            </div>
+            <p class="text-body-sm text-muted max-prose text-pretty">
+              Lima penggerak di balik kurasi editorial, pengarahan visual, dan produksi
+              lookbook P!NKDOLCE.
+            </p>
+          </div>
+
+          <div class="team-grid">
+
+            <!-- Member 1 -->
+            <article class="team-card">
+              <div class="team-card__body">
+                <div class="media-frame media-frame--portrait">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrDOMfQrjBF5Uynig4H10_nVxXBExN21munMZDfSGQvbTPu6mdHiOTnxY2lf2ND2K_G1sgTxh1Q2uVx4X49otZJnDx-aq7N8hmOWRSGK5VilTuezsZpAcIKMGa2h2V3SfqogdX8Ky2mmZ2PLGm123EC-u32zC2-f6ACmiIhxxtcZZatGDEl3TjwtyITybbsQgDqqbmVDGxU3ZRv-woDMiWXzUsaGCevoF5Ax9x4msowATiJnr3aJUW2df_fs"
+                    alt="Potret Skolastika Reiviolita Putri, Pemimpin Redaksi P!NKDOLCE">
+                </div>
+                <div class="team-card__meta">
+                  <span class="text-label-sm eyebrow text-primary">Pemimpin Redaksi</span>
+                  <h3 class="text-headline-sm">Skolastika Reiviolita Putri</h3>
+                </div>
+              </div>
+              <p class="text-body-sm text-muted">Mengawal arah editorial dan kurasi isu mode Nusantara.</p>
+            </article>
+
+            <!-- Member 2 -->
+            <article class="team-card">
+              <div class="team-card__body">
+                <div class="media-frame media-frame--portrait">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrBQ-A2bID_hkDii4uiSY08iXWPy1issaxFF8i-PfYIlFUL6Jn0q5oY7fILx15zwW_TET_xy5J5ERZ0zG9kJZalfoDC_sbPjN2nlpXSMjuLGDSq8wBnHRV2Bbmyi5KzrD5NQpBI0mKzjEqaX_wTF6AWIRPShZy8r8krjMinu1fyGydJC-SQqjsdwq5o2G_ymxF2IDIsWWpJ1h8M8v0BaTsRCGSGyQNUckK85_V0jDi08UbLSJWmOZPiMf9Kl"
+                    alt="Potret Brigitta Maura Ariel Chrisanta, Direktur Kreatif P!NKDOLCE">
+                </div>
+                <div class="team-card__meta">
+                  <span class="text-label-sm eyebrow text-primary">Direktur Kreatif</span>
+                  <h3 class="text-headline-sm">Brigitta Maura Ariel Chrisanta</h3>
+                </div>
+              </div>
+              <p class="text-body-sm text-muted">Merancang tata letak majalah dan identitas visual tiap edisi.</p>
+            </article>
+
+            <!-- Member 3 -->
+            <article class="team-card">
+              <div class="team-card__body">
+                <div class="media-frame media-frame--portrait">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrA43JVcfLUkDLcs9lsjLQ4mHpAtBCIfbrdMGy_oHm9CTjkLodT0IEXELqHvauT1pZamt6QQeUQ75xpWYgD0bMhXRj_uFn67E96B0k0jBWILRneKoQMXXn13ZzpYvcKRttwB-EYXf8cN4CuTdhelXBxL8Pbf_iHjwzjXlaGdeMbRJ8P-8vVn5jLcW_c31b8-x1fqBVbTTjHveVpH6QaFyXQFwAPbYOLc93B2QgK3b1Tb_R0oh5kKoa-9DuVf"
+                    alt="Potret Callysta Putri Ardhana Reswari, Editor Fesyen P!NKDOLCE">
+                </div>
+                <div class="team-card__meta">
+                  <span class="text-label-sm eyebrow text-primary">Editor Fesyen</span>
+                  <h3 class="text-headline-sm">Callysta Putri Ardhana Reswari</h3>
+                </div>
+              </div>
+              <p class="text-body-sm text-muted">Mengkurasi profil desainer muda dan tren gaya jalanan.</p>
+            </article>
+
+            <!-- Member 4 (foto sumber terpotong → placeholder) -->
+            <article class="team-card">
+              <div class="team-card__body">
+                <div class="media-frame media-frame--portrait">
+                  <img
+                    src="/images/WhatsApp Image 2026-12-02 at 08.25.15.jpeg"
+                    alt="Potret anggota tim redaksi P!NKDOLCE">
+                </div>
+                <div class="team-card__meta">
+                  <span class="text-label-sm eyebrow text-primary">Redaktur Pelaksana</span>
+                  <h3 class="text-headline-sm">Aprilia Santika Dharma</h3>
+                </div>
+              </div>
+              <p class="text-body-sm text-muted">Mengoordinasikan jadwal produksi dan penyuntingan naskah.</p>
+            </article>
+
+            <!-- Member 5 (foto sumber tidak tersedia → placeholder) -->
+            <article class="team-card">
+              <div class="team-card__body">
+                <div class="media-frame media-frame--portrait">
+                  <img
+                    src="/images/WhatsApp Image 2026-12-02 at 08.20.49.jpeg"
+                    alt="Potret anggota tim redaksi P!NKDOLCE">
+                </div>
+                <div class="team-card__meta">
+                  <span class="text-label-sm eyebrow text-primary">Fotografer Utama</span>
+                  <h3 class="text-headline-sm">Anna Grestine Paolin</h3>
+                </div>
+              </div>
+              <p class="text-body-sm text-muted">Bertanggung jawab atas arahan visual setiap sesi pemotretan.</p>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="font-display text-headline-sm">P<span class="logo-mark">!</span>NKDOLCE</span>
+          <span class="text-body-sm text-muted">Editorial Fesyen, Lookbook &amp; Gaya Indonesia · Terbit Dwimingguan</span>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html" class="footer-link text-body-sm">Redaksi</a>
+          <a href="lookbook.html" class="footer-link text-body-sm">Arsip Edisi</a>
+          <a href="desainer.html" class="footer-link text-body-sm">Kontak Studio</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
